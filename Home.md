@@ -11,7 +11,7 @@
 * [MVP Features](https://github.com/codewjm/ArtMarts/wiki/MVP-Features)
 * [Redux State Shape](https://github.com/codewjm/ArtMarts/wiki/Redux-State-Shape)
 * [User Stories](https://github.com/codewjm/ArtMarts/wiki/User-Stories)
-* [Wireframes] (https://github.com/codewjm/ArtMarts/wiki/Wireframes)
+* [Wireframes](https://github.com/codewjm/ArtMarts/wiki/Wireframes)
 
 Frontend:
 
