@@ -1,9 +1,9 @@
-### ArtMarts - A Clone of inspired by Etsy
+## ArtMarts - A Clone of inspired by Etsy
 
 [ArtMarts](https://artmarts.herokuapp.com/) is an MVP clone of the [Etsy](https://www.etsy.com/) web application.  
 
 
-## Site Resources: 
+### Site Resources: 
 
 * [ArtMarts Live Link](https://artmarts.herokuapp.com/)
 * [API Routes](https://github.com/codewjm/ArtMarts/wiki/API-Routes)
@@ -36,11 +36,11 @@ Hosted On:
 ![image](https://user-images.githubusercontent.com/20654267/192156972-28d4bd6a-7012-4d73-8bbd-105cfba12108.png)
 
 
-## MVP Features
+### MVP Features
 * Shops 
 * Items
 * Reviews 
 
-## Features Coming Soon
+### Features Coming Soon
 * Categories 
 * Search 
