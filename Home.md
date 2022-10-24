@@ -1,4 +1,4 @@
-# ArtMarts - A Clone of Etsy
+### ArtMarts - A Clone of inspired by Etsy
 
 [ArtMarts](https://artmarts.herokuapp.com/) is an MVP clone of the [Etsy](https://www.etsy.com/) web application.  
 
