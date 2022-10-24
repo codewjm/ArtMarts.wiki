@@ -65,7 +65,7 @@ _Create Item:_
 
 - As a Logged-in user I want to create an item to list from my shop.
 
-_Read Items:_
+_Viewing Items:_
 
 - As a Logged-in user I want to view the available items of any shop, regardless of login.
 
