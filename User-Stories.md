@@ -1,4 +1,4 @@
-**User Authentication:**
+## User Authentication:
 
 _Sign Up_
 - As a new user on the site, I want to be able to sign up and have an account. 
@@ -22,7 +22,7 @@ _Demo User_
 _Log Out_
 - As an authenticated user, I want to log out using a logout button on the navigation bar.
 
-**Shops:**
+## Shops:
 
 _Create Shops:_
 
@@ -42,7 +42,7 @@ _Delete Shops:_
 - I want to be able to delete shops from the website via the /shops/:shopId page.
 - Only a user who owns the shop will see the delete functionality on the /shops/:shopId page.
 
-**Reviews:**
+## Reviews:
 
 _Create Review:_
 - As an authenticated user, I want to be able to post a review of an item.
@@ -56,20 +56,20 @@ _Updating Reviews:_
 - As a user who did not write the review, I want to hide the update form. 
 
 _Deleting Reviews:_
-- As the author of a review I want to be able to delete my review of an item from the /items/ItemId page 
+- As the author of a review I want to be able to delete my review of an item from the /items/ItemId page .
 - As a user who did not write the review, I want to hide the delete functionality. 
 
-**Items**
+## Items
 
 _Item:_
 
-- Logged-in and authenticated users will have the ability to create an item to list from their shop
+- Logged-in users will have the ability to create an item to list from their shop.
 
 _Read Items:_
 
-- Any user will be able to view the available items of any shop, regardless of login
+- Any user will be able to view the available items of any shop, regardless of login.
 
 _Delete Item:_
 
-- I want to be able to delete the items from /items/itemId page
+- I want to be able to delete the items from /items/itemId page.
 - Only a user who owns the shop will see the delete for an item on the /items/itemId page.
