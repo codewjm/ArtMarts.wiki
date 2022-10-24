@@ -63,16 +63,16 @@
 ## CART ITEMS
 
 `GET /api/cart_items`
-* Returns all added items of a cart
+* Returns all added items of a users cart
 
 `POST /api/cart_items`
-* Adds an item to the shopping cart
+* Adds an item to the users cart
 
 `PUT /api/cart_items/:item:Id`
-* Updates the quantity of item(s) in your shopping cart
+* Updates the quantity of item(s) in the users cart
 
 `DELETE /api/cart_items/:itemId`
-* Deletes an existing cart item
+* Deletes an existing cart item from the users cart
 
 
 ## Reviews 
@@ -87,10 +87,10 @@
 * Creates and returns a review for an item
 
 `PUT /api/reviews/review:id`
-* Updates and returns an existing review
+* Updates and returns an existing review belonging to current user
 
 `DELETE /api/reviews/:reviewId`
-* Deletes an existing review 
+* Deletes an existing review belonging to current user
 
 
 ## CATEGORIES
