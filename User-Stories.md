@@ -73,3 +73,8 @@ _Delete Item:_
 
 - I want to be able to delete the items from /items/itemId page.
 - Only a user who owns the shop will see the delete for an item on the /items/itemId page.
+
+
+### User Stories Coming Soon 
+* Cart Items
+* Categories
