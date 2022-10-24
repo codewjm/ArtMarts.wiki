@@ -61,18 +61,22 @@ _Deleting Reviews:_
 
 ## Items
 
-_Item:_
+_Create Item:_
 
-- Logged-in users will have the ability to create an item to list from their shop.
+- As a Logged-in user I want to create an item to list from my shop.
 
 _Read Items:_
 
-- Any user will be able to view the available items of any shop, regardless of login.
+- As a Logged-in user I want to view the available items of any shop, regardless of login.
+
+_Update Items:_
+
+- As a Logged-in user I want to update an item to list from my shop.
 
 _Delete Item:_
 
-- I want to be able to delete the items from /items/itemId page.
-- Only a user who owns the shop will see the delete for an item on the /items/itemId page.
+- As a Logged-in user I want to delete the items from /items/itemId page if it bleongs to my shop and account.
+(Only a user who owns the shop will see the delete for an item on the /items/itemId page)
 
 
 ### User Stories Coming Soon 
