@@ -65,4 +65,3 @@
 * [ CREATE ] : Users can search for shops by shop name and items by item name and tagged category.
 * [ READ ] : Users can view all search results returned from their search/filtered search.
 
----
