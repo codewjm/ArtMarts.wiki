@@ -21,8 +21,8 @@ store = {
     }
   },
   cart_items: {
-    itemId: {
-      itemData,
+    cart_ItemId: {
+      cart_ItemData,
     }
   },
   categories: { 
