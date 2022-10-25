@@ -1,3 +1,4 @@
 # ArtMarts DB Schema
 
-![ArtMarts_Schema](https://user-images.githubusercontent.com/95896008/197645075-501882a4-5856-46cb-b9d0-067e31b419c3.png)
+
+![ArtMarts_Schema](https://user-images.githubusercontent.com/95896008/197709120-ccb564bc-afe7-44c4-b88b-0396a0989721.png)
