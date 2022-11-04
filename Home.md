@@ -39,8 +39,10 @@ Hosted On:
 ### MVP Features
 * Shops 
 * Items
-* Reviews 
+
 
 ### Features Coming Soon
+* Search Bar
+* Reviews 
 * Categories 
 * Search 
