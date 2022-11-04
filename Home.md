@@ -42,6 +42,7 @@ Hosted On:
 
 
 ### Features Coming Soon
+* AWS Implementation for Uploading Images
 * Search Bar
 * Reviews 
 * Categories 
